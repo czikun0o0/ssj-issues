@@ -25,7 +25,7 @@ body:
     id: steps
     attributes:
       label: 复现步骤
-      1. 进入地图/副本 -> 2. 触发操作 -> 3. 报错表现
+      placeholder: "1. 进入地图/副本 -> 2. 触发操作 -> 3. 报错表现"
     validations:
       required: true
   - type: textarea
