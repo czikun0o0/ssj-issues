@@ -1,0 +1,37 @@
+name: Bug 反馈
+description: 报告「氺世界」公益服中的游戏异常、掉线、卡死或数值错误
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: server_role
+    attributes:
+      label: 区服与角色名
+      placeholder: 例如：1服 / 角色ID 或昵称
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 设备与客户端
+      options:
+        - 安卓
+        - iOS
+        - PC / 模拟器
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      1. 进入地图/副本 -> 2. 触发操作 -> 3. 报错表现
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际表现与截图
+      description: 请尽量附上截图、录屏或报错提示文字
+    validations:
+      required: true
